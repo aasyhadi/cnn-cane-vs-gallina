@@ -37,10 +37,12 @@ Rasio:
 - SavedModel disimpan menggunakan `model.export(SAVEDMODEL_DIR)` (bukan `model.save(folder)`).
 
 ## Struktur Submission
+
+```text
 submission/
 ├── tfjs_model/
 │   ├── model.json
-│   └── group*-shard*.bin
+│   └── group1-shard1of1.bin
 ├── tflite/
 │   ├── model.tflite
 │   └── label.txt
