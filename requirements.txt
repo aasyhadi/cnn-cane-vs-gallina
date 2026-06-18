@@ -1,0 +1,8 @@
+tensorflow
+keras
+kaggle
+split-folders
+tensorflowjs
+numpy
+matplotlib
+Pillow
